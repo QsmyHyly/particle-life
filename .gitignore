@@ -1,0 +1,10 @@
+build/
+assets/
+dist/
+shots/
+node_modules/
+r8.jar
+*.keystore
+*.log
+rust/target/
+web/wasm.js

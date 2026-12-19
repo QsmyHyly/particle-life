@@ -1,0 +1,9 @@
+{
+  "name": "particle-life",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "bash build.sh",
+    "test": "NODE_PATH=/root/workspace/dawnbreak/node_modules node tests/test.cjs"
+  }
+}
