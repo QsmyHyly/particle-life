@@ -3,6 +3,8 @@
 20 类粒子、可编辑 20×20 力表、参数可调的粒子生命小游戏。
 物理计算在 Rust 里，编译成 WebAssembly 跑在 Android WebView 里；界面是单文件 HTML。
 
+作者哔哩哔哩主页：<https://space.bilibili.com/1525999910>（奇思妙语胡言乱语）
+
 ## 功能
 
 - 力表：选中一种粒子（行），编辑它对 20 种粒子（列）的力；正数吸引、负数排斥，对角是同类之间的力。
@@ -38,3 +40,8 @@ NODE_PATH=/root/workspace/dawnbreak/node_modules node tests/test.cjs
 ```
 
 参考实现在无头 Chromium（手机同机）上：默认 320 粒子约 60 fps，2400 粒子约 27 fps。
+
+## 作者
+
+- GitHub：[QsmyHyly](https://github.com/QsmyHyly)
+- 哔哩哔哩：奇思妙语胡言乱语（[UID 1525999910](https://space.bilibili.com/1525999910)）
